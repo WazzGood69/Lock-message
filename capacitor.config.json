@@ -1,6 +1,6 @@
 {
   "appId": "com.vaultchat.messenger",
-  "appName": "Lock Message",
+  "appName": "VaultChat",
   "webDir": "www",
   "bundledWebRuntime": false,
   "server": {
